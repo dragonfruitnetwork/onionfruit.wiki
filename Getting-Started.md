@@ -1,0 +1,29 @@
+# Minimum Requirements
+
+* 2GB RAM
+* Windows 7/8(.1)/10 with .NET Framework 4.7.2 or 4.8 installed.
+
+# Download and Install
+
+1. If you don't already have .NET Framework, go to the Microsoft Website and download the latest Client version of .NET Framework (any edition will do, but the SDK is bigger and not needed). You should reboot after this, to stop any future issues after installation. The Windows 10 Creators Update has this pre-installed, if you have this then do not worry.
+
+2. Grab the latest copy of OnionFruit (MSI File) from the [Downloads](https://github.com/dragonfruitnetwork/onionfruit/releases) page on GitHub.
+
+3. Run and install the file you just downloaded.
+
+4. Boot the app.
+
+# Connecting to Tor
+
+OnionFruit Makes it easy to get connected in seconds:
+
+1. Select an exit country, if you do not have a preference, leave it set to Random and proceed. This cannot be changed whilst connected (you must disconnect to change countries)
+
+2. Flick the toggle in the coloured header on the right hand side. Wait a few seconds for it to go green and then you are free to browse on whatever you want.
+
+3. To disconnect, flick the switch back and wait for it to go red.
+
+### Disclaimer
+
+DragonFruit Network does not endorse any illegal activity undertaken using this app. We also provide no warranty and guarantee that you are completely anonymous. DragonFruit Network accepts no responsibility for any user activity. DragonFruit Network does not own/maintain any of the servers connected to the Tor network - we can’t guarantee the servers will always be online.
+
