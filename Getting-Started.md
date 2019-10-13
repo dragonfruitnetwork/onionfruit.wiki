@@ -5,13 +5,13 @@
 
 # Download and Install
 
-1. If you don't already have .NET Framework, go to the Microsoft Website and download the latest Client version of .NET Framework (any edition will do, but the SDK is bigger and not needed). You should reboot after this, to stop any future issues after installation. The Windows 10 Creators Update has this pre-installed, if you have this then do not worry.
+1. If you don't already have .NET Framework, go to the Microsoft Website and download the latest version (any edition will do, but the SDK is bigger and not needed). You should reboot after this, to stop any future issues after installation. You may not need to do this if you have Windows 10 and have updated it in the last year.
 
 2. Grab the latest copy of OnionFruit (MSI File) from the [Downloads](https://github.com/dragonfruitnetwork/onionfruit/releases) page on GitHub.
 
-3. Run and install the file you just downloaded.
+3. Run and install the downloaded file.
 
-4. Boot the app.
+4. Open the app (check your desktop).
 
 # Connecting to Tor
 
