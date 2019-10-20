@@ -1,7 +1,7 @@
 # Minimum Requirements
 
 * 2GB RAM
-* Windows 7/8(.1)/10 with .NET Framework 4.7.2 or 4.8 installed.
+* Windows 7/8.1 (English Display Language only) **OR** Windows 10. Both must have .NET Framework 4.7.2 or 4.8 installed.
 
 # Download and Install
 
