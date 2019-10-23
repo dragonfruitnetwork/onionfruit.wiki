@@ -1,7 +1,8 @@
 # Minimum Requirements
 
 * 2GB RAM
-* Windows 10. You **must** have .NET Framework **4.7.2** or **4.8** installed. (We won't respond to help requests for Windows 8.1 or below)
+* Windows 10. You **must** have .NET Framework **4.7.2** or **4.8** installed. 
+> Please note we won't respond to support requests for clients running Windows 8.1 or below
 
 # Download and Install
 
