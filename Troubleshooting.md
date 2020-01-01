@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Before contacting us, check out these common problems (and fixes).
 > Please note we won't assist anybody running OnionFruit on Windows 7 or 8(.1)
 
