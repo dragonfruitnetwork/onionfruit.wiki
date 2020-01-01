@@ -1,6 +1,7 @@
 # Minimum Requirements
 
 * 2GB RAM
+* **Non** proxied internet connection (ie a work or school may not work here)
 * Windows 10. You **must** have .NET Framework **4.7.2** or **4.8** installed. 
 > Please note we won't respond to support requests for clients running Windows 8.1 or below
 
@@ -8,11 +9,11 @@
 
 1. If you don't already have .NET Framework, go to the Microsoft Website and download the latest version (any edition will do, but the SDK is bigger and not needed). You should reboot after this, to stop any future issues after installation. You may not need to do this if you have Windows 10 and have updated it in the last year.
 
-2. Grab the latest copy of OnionFruit (MSI File) from the [Downloads](https://github.com/dragonfruitnetwork/onionfruit/releases) page on GitHub.
+2. Grab the latest copy of OnionFruit [here](https://github.com/dragonfruitnetwork/onionfruit/releases/latest/download/install.exe).
 
 3. Run and install the downloaded file.
 
-4. Open the app (check your desktop).
+4. Give it 15 seconds or so then check your desktop. A shortcut will be placed for you to run
 
 # Connecting to Tor
 
