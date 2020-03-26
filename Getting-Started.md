@@ -24,8 +24,3 @@ OnionFruit™ Makes it easy to get connected in seconds:
 2. Flick the toggle in the coloured header on the right hand side. Wait a few seconds for it to go green and then you are free to browse on whatever you want.
 
 3. To disconnect, flick the switch back and wait for it to go red.
-
-### Disclaimer
-
-DragonFruit Network does not endorse any illegal activity undertaken using this app. We also provide no warranty and guarantee that you are completely anonymous. DragonFruit Network accepts no responsibility for any user activity. DragonFruit Network does not own/maintain any of the servers connected to the Tor network - we can’t guarantee the servers will always be online. OnionFruit™ Connect is produced independently Tor® and carries no guarantee from The Tor Project about quality, suitability or anything else.
-
