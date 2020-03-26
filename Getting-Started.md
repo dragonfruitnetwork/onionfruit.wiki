@@ -9,7 +9,7 @@
 
 1. If you don't already have .NET Framework, go to the Microsoft Website and download the latest version (any edition will do, but the SDK is bigger and not needed). You should reboot after this, to stop any future issues after installation. You may not need to do this if you have Windows 10 and have updated it in the last year.
 
-2. Grab the latest copy of OnionFruit [here](https://github.com/dragonfruitnetwork/onionfruit/releases/latest/download/install.exe).
+2. Grab the latest copy of OnionFruit™ [here](https://github.com/dragonfruitnetwork/onionfruit/releases/latest/download/install.exe).
 
 3. Run and install the downloaded file.
 
@@ -17,7 +17,7 @@
 
 # Connecting to Tor
 
-OnionFruit Makes it easy to get connected in seconds:
+OnionFruit™ Makes it easy to get connected in seconds:
 
 1. Select an exit country, if you do not have a preference, leave it set to Random and proceed. This cannot be changed whilst connected (you must disconnect to change countries)
 
@@ -27,5 +27,5 @@ OnionFruit Makes it easy to get connected in seconds:
 
 ### Disclaimer
 
-DragonFruit Network does not endorse any illegal activity undertaken using this app. We also provide no warranty and guarantee that you are completely anonymous. DragonFruit Network accepts no responsibility for any user activity. DragonFruit Network does not own/maintain any of the servers connected to the Tor network - we can’t guarantee the servers will always be online.
+DragonFruit Network does not endorse any illegal activity undertaken using this app. We also provide no warranty and guarantee that you are completely anonymous. DragonFruit Network accepts no responsibility for any user activity. DragonFruit Network does not own/maintain any of the servers connected to the Tor network - we can’t guarantee the servers will always be online. OnionFruit™ Connect is produced independently Tor® and carries no guarantee from The Tor Project about quality, suitability or anything else.
 
