@@ -13,7 +13,7 @@
 
 3. Run and install the downloaded file.
 
-4. Give it 15 seconds or so then check your desktop. A shortcut will be placed for you to run
+4. Wait for the app to start. It can take up to 15 seconds depending on what else your computer is doing. If nothing has happened, check the desktop. There should be a shortcut to launch the app
 
 # Connecting to Tor
 
