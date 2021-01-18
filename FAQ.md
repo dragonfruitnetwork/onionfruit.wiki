@@ -6,8 +6,9 @@ Yes, providing it's capable of using SOCKS5 and is set to use the system proxy, 
 
 ## Can I connect to .onion sites
 
-No, because of the way you connect to .onion sites, a conventional browser can't be used (there is no DNS lookup, per-se)
-You'll have to use the Tor Browser for this one. If anyone finds a way using the expert bundle only, let us know in an issue or at inbox@dragonfruit.network and we'll be more than happy to hear you out.
+If you have version 2021.116 (which is on cutting edge), you can enable the SecurDNS feature which will allow any app to resolve `.onion` sites. This requires admin and is currently an experimental feature.
+
+For more information, see the DNS routing page
 
 ## Do you have a portable copy?
 
