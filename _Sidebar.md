@@ -7,7 +7,7 @@
 ### Features
 
 - [Automatic Updating](https://github.com/dragonfruitnetwork/onionfruit/wiki/Updating-OnionFruit%E2%84%A2)
-- DNS Routing (SecurDNS)
+- [DNS Routing (SecurDNS)](https://github.com/dragonfruitnetwork/onionfruit/wiki/DNS-Routing)
 - Bridges
 - Proxy
 
