@@ -8,7 +8,7 @@ Yes, providing it's capable of using SOCKS5 and is set to use the system proxy, 
 
 If you have version 2021.116 (which is on cutting edge), you can enable the SecurDNS feature which will allow any app to resolve `.onion` sites. This requires admin and is currently an experimental feature.
 
-For more information, see the DNS routing page
+For more information, see the [DNS routing page](https://github.com/dragonfruitnetwork/onionfruit/wiki/DNS-Routing)
 
 ## Do you have a portable copy?
 
