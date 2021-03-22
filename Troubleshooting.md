@@ -1,5 +1,5 @@
 Before contacting us, check out these common problems (and fixes).
-> Please note we won't assist anybody running OnionFruit™ on Windows 7 or 8(.1)
+Please note we are less likely to assist people running this on Windows 7/8
 
 ### Proxy
 If you need to connect through a proxy, we do not currently offer any method to connect. We may look at changing this in the future.
