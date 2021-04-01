@@ -20,4 +20,5 @@ While this now allows for dark-net sites to be viewed inside a normal browser, *
 - This will replace your DNS settings while the session is active, replacing them with the originals on disconnect.
 - Upto 4 fallback servers will be selected. If none are provided, they will default to [CloudFlare's 1.1.1.1 DNS service](https://1.1.1.1/dns/)
 - **This is currently experimental**. Don't expect everything to be 100%. We encourage you to open an issue if something isn't working.
+- If no sites are working, try disabling IPv6, as some ISPs seem to be unable to get it to work properly.
 - **Dark net responsibly**. As per our [disclaimer](https://github.com/dragonfruitnetwork/onionfruit/wiki/Disclaimer), we take no responsibility if you get caught.
