@@ -1,6 +1,11 @@
 Before contacting us, check out these common problems (and fixes).
 Please note we are less likely to assist people running this on Windows 7/8
 
+### I have no internet connection after using OnionFruit™
+Firstly, don't freak out _too_ much. First check if you can disable Tor from the toggle inside the OnionFruit™ window. If you've killed the app or that has no effect, open task manager and kill `tor.exe` and `DragonFruit.OnionFruit.Windows.exe`. You can then find the proxy settings (on Windows 10 search for Proxy) and disable the proxy from there.
+
+If the issue still isn't fixed, please open an issue or contact us at inbox@dragonfruit.network
+
 ### Proxy
 If you need to connect through a proxy, we do not currently offer any method to connect. We may look at changing this in the future.
 
