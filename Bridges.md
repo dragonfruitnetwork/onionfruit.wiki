@@ -1,10 +1,11 @@
 ### Overview
+Bridges are a way for people who have restricted/censored internet to be able to circumvent these restrictions by connecting to a non-public guard or through disguising network traffic.
 
 Currently, OnionFruit™ supports 3 types of bridges:
 
 - Unobfuscated (all versions)
-- obfs4 (introduced in 2021.420)
-- meek (introduced in 2021.420)
+- obfs4 (introduced in 2021.415)
+- meek (introduced in 2021.415)
 
 ### Setup
 
