@@ -7,7 +7,7 @@ Advanced Tor users can use the built-in Tor Control interface to send and receiv
 2. Right-click in the app
 3. Click `Tor Control`
 
-A window should show that says ```authenticating... 250 OK```. at this point you can then use the message box at the bottom of the screen to send a command to the Tor process.
+A window should show that says ```authenticating... 250 OK```. At this point you can then use the message box at the bottom of the screen to send a command to the Tor process.
 
 ### Notes
 - **This is experimental** and could break or change between updates. Suggestions should be opened as issues on this GitHub repo.
