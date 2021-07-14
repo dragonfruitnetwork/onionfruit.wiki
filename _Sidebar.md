@@ -10,7 +10,6 @@
 - [DNS Routing (SecurDNS)](https://github.com/dragonfruitnetwork/onionfruit/wiki/DNS-Routing)
 - [Bridges](https://github.com/dragonfruitnetwork/onionfruit/wiki/Bridges)
 - [Tor Control](https://github.com/dragonfruitnetwork/onionfruit/wiki/Tor-Control-Console)
-- Proxy
 
 ### Resources
 
