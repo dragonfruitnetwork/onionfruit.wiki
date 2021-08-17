@@ -15,4 +15,5 @@
 
 - [FAQ](https://github.com/dragonfruitnetwork/onionfruit/wiki/FAQ)
 - [Launch Arguments](https://github.com/dragonfruitnetwork/onionfruit/wiki/Launch-Arguments)
+- [Reporting Issues](https://github.com/dragonfruitnetwork/onionfruit/wiki/Reporting-Issues)
 - [Troubleshooting](https://github.com/dragonfruitnetwork/onionfruit/wiki/Troubleshooting)
