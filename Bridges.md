@@ -6,6 +6,7 @@ Currently, OnionFruit™ supports 3 types of bridges:
 - Unobfuscated (all versions)
 - obfs4 (introduced in 2021.415)
 - meek (introduced in 2021.415)
+- snowflake (introduced in 2021.818)
 
 ### Setup
 
