@@ -2,6 +2,8 @@
 
 OnionFruit™ DNS Routing (also known as SecurDNS) was introduced in the 2021.116 update, allowing DNS queries to be resolved through Tor.
 
+> There are known issues with Windows 11. See [this issue](https://github.com/dragonfruitnetwork/onionfruit/issues/22) for more details
+
 This enables a Tor feature allowing `.onion` sited to be mapped locally, where the Tor client can then perform the request to the correct server.
 While this now allows for dark-net sites to be viewed inside a normal browser, **it is strongly discouraged** as trackers and the browser itself could be used to identify you. The Tor browser is a much better alternative if you're actually serious.
 
