@@ -14,9 +14,9 @@ Currently, OnionFruit™ supports 3 types of bridges:
 2. Open the settings page
 3. Navigate to the "Bridges" tab
 4. Enable the bridge option (toggle switch)
-5. Select the bridge type and enter the bridge lines (as shown on the BridgeDB site or otherwise)
+5. Select the bridge type and enter the bridge lines if required (as shown on the BridgeDB site or otherwise)
 
 ### Notes
 - Bridges will override any pre-existing setting relating to Tor input country (from the Tor config tab)
 - Bridges can be fetched from the [Tor BridgeDB](https://bridges.torproject.org/options)
-- The only public meek server currently available is meek-azure. This can be used with the config line `meek 0.0.2.0:3 97700DFE9F483596DDA6264C4D7DF7641E1E39CE url=https://meek.azureedge.net/ front=ajax.aspnetcdn.com`
+- meek and snowflake use public directories and as such, don't need any user-defined bridge lines. They are automatically filled in by the client.
